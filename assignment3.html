@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recipe Page</title>
+
+    <!-- Internal CSS -->
+    <style>
+
+        /* General styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf2;
+            color: #333;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #356859;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        /* Main content */
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Recipe image */
+        figure {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        figure img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+        }
+
+        figcaption {
+            color: #777;
+            font-style: italic;
+            margin-top: 8px;
+        }
+
+        /* Cooking time */
+        mark {
+            background-color: #ffe08a;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        /* Sections */
+        section {
+            margin-top: 30px;
+        }
+
+        section h2 {
+            color: #356859;
+            border-bottom: 2px solid #e6b566;
+            padding-bottom: 8px;
+        }
+
+        /* Ingredients and steps */
+        ul, ol {
+            padding-left: 30px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* Warning */
+        strong {
+            color: #c0392b;
+        }
+
+        /* Nutrition details */
+        details {
+            background-color: #f1f7f3;
+            padding: 15px;
+            margin-top: 25px;
+            border-radius: 8px;
+            border: 1px solid #c5dfce;
+        }
+
+        summary {
+            color: #356859;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        details ul {
+            margin-bottom: 0;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            main {
+                margin: 15px;
+                padding: 18px;
+            }
+
+            figure img {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Vegetable Fried Rice</h1>
+        <p>A simple and delicious homemade recipe.</p>
+    </header>
+
+    <main>
+
+        <figure>
+            <img
+                src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500"
+                alt="Vegetable Fried Rice"
+                width="400"
+                height="250">
+
+            <figcaption>Delicious Vegetable Fried Rice</figcaption>
+        </figure>
+
+        <p>
+            Cooking Time:
+            <mark>30 minutes</mark>
+        </p>
+
+        <section>
+            <h2>Ingredients</h2>
+
+            <ul>
+                <li>2 cups cooked rice</li>
+                <li>1 cup chopped vegetables</li>
+                <li>2 tablespoons oil</li>
+                <li>1 tablespoon soy sauce</li>
+                <li>2 garlic cloves</li>
+                <li>Salt as required</li>
+                <li>Pepper powder</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Steps</h2>
+
+            <ol>
+                <li>Heat oil in a pan.</li>
+                <li>Add chopped garlic and vegetables.</li>
+                <li>Cook the vegetables for a few minutes.</li>
+                <li>Add cooked rice to the pan.</li>
+                <li>Add soy sauce, salt and pepper.</li>
+                <li>Mix everything properly.</li>
+                <li>Serve hot.</li>
+            </ol>
+        </section>
+
+        <p>
+            <strong>Warning:</strong>
+            Be careful while handling the hot pan and oil.
+        </p>
+
+        <details>
+            <summary>Nutrition Facts</summary>
+
+            <ul>
+                <li>Calories: 250 kcal</li>
+                <li>Protein: 5 g</li>
+                <li>Carbohydrates: 40 g</li>
+                <li>Fat: 8 g</li>
+            </ul>
+        </details>
+
+    </main>
+
+</body>
+</html>
