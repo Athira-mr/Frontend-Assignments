@@ -1,0 +1,1 @@
+The sample pages currently use remote Unsplash image URLs. Replace them with local assets if required by your trainer.

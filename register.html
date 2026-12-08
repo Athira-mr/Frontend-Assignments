@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register your interest in a TechSkills Academy learning path.">
+  <title>Student Registration | TechSkills Academy</title>
+  <link rel="stylesheet" href="css/academy-theme.css">
+</head>
+<body id="top">
+  <!-- Shared academy identity and primary navigation -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brandmark" href="index.html"><span class="brand-symbol" aria-hidden="true">T</span><span>TechSkills Academy<small>Learn • Build • Become</small></span></a>
+      <nav class="site-route" aria-label="Main navigation"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="courses.html">Courses</a> <a href="gallery.html">Gallery</a> <a href="register.html" aria-current="page">Register</a> <a href="contact.html">Contact</a> <a href="faq.html">FAQ</a></nav>
+    </div>
+  </header>
+  <main class="page-shell">
+    <header class="page-intro"><p class="eyebrow">Start learning</p><h1>Student registration.</h1><p>Complete this sample form to practise HTML form controls. Use fictional details only; never enter a real password.</p></header>
+    <form class="form-panel" action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+      <fieldset><legend>Personal details</legend><div class="form-columns">
+        <div class="form-field"><label for="full-name">Full name</label><input id="full-name" name="full_name" type="text" placeholder="e.g. Ananya Menon" minlength="2" maxlength="60" autocomplete="name" required autofocus></div>
+        <div class="form-field"><label for="email-address">Email address</label><input id="email-address" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+        <div class="form-field"><label for="sample-password">Practice password (do not use a real one)</label><input id="sample-password" name="sample_password" type="password" minlength="8" placeholder="At least 8 characters" autocomplete="off"></div>
+        <div class="form-field"><label for="phone-number">Phone number</label><input id="phone-number" name="phone" type="tel" placeholder="+91 98765 43210" pattern="[+]?[0-9 -]{8,16}" title="Enter 8 to 16 digits, spaces, hyphens or a leading plus sign"></div>
+        <div class="form-field"><label for="portfolio-url">Portfolio or LinkedIn URL</label><input id="portfolio-url" name="website" type="url" placeholder="https://example.com"></div>
+        <div class="form-field"><label for="birth-date">Date of birth</label><input id="birth-date" name="birth_date" type="date"></div>
+      </div><p>Gender (optional)</p><div class="inline-choice"><label><input type="radio" name="gender" value="female"> Female</label><label><input type="radio" name="gender" value="male"> Male</label><label><input type="radio" name="gender" value="prefer_not_to_say" checked> Prefer not to say</label></div></fieldset>
+      <fieldset><legend>Course selection</legend><div class="form-columns"><div class="form-field"><label for="course-choice">Choose a course</label><select id="course-choice" name="course" required><optgroup label="Development"><option value="python" selected>Python Development</option></optgroup><optgroup label="Data and Cloud"><option value="analytics">Data Analytics</option><option value="cloud">Cloud Foundations</option></optgroup></select></div><div class="form-field"><label for="study-interests">Other areas of interest (select multiple)</label><select id="study-interests" name="interests" multiple size="3"><option>Web development</option><option>Artificial Intelligence</option><option>Cloud deployment</option></select></div><div class="form-field"><label>Skills you would like to practise</label><div class="inline-choice"><label><input type="checkbox" name="skills" value="python"> Python</label><label><input type="checkbox" name="skills" value="sql"> SQL</label><label><input type="checkbox" name="skills" value="html-css"> HTML/CSS</label></div></div><div class="form-field"><label for="preferred-city">Preferred city</label><input id="preferred-city" name="city" list="city-options" placeholder="Start typing a city"><datalist id="city-options"><option value="Thiruvananthapuram"><option value="Kochi"><option value="Kozhikode"><option value="Bengaluru"></datalist></div></div></fieldset>
+      <fieldset><legend>Learning preferences</legend><div class="form-columns"><div class="form-field"><label for="learner-age">Age</label><input id="learner-age" name="age" type="number" min="16" max="100" step="1" placeholder="Age"></div><div class="form-field"><label for="confidence-rating">Current confidence (1–10)</label><input id="confidence-rating" name="confidence" type="range" min="1" max="10" step="1"></div><div class="form-field"><label for="favourite-colour">Choose an accent colour</label><input id="favourite-colour" name="accent_colour" type="color" value="#5146d8"></div><div class="form-field"><label for="class-time">Preferred class time</label><input id="class-time" name="class_time" type="time"></div><div class="form-field"><label for="orientation-date">Orientation date and time</label><input id="orientation-date" name="orientation" type="datetime-local"></div><div class="form-field"><label for="start-month">Preferred start month</label><input id="start-month" name="start_month" type="month"></div><div class="form-field"><label for="study-week">Preferred study week</label><input id="study-week" name="study_week" type="week"></div><div class="form-field"><label for="reference-code">Reference code (read only)</label><input id="reference-code" name="reference_code" value="TSA-2026-DEMO" readonly></div></div><div class="form-field"><label for="disabled-field">Unavailable batch field</label><input id="disabled-field" value="To be announced" disabled></div></fieldset>
+      <fieldset><legend>Uploads and message</legend><div class="form-field"><label for="resume-file">Upload sample document (PDF only)</label><input id="resume-file" name="documents" type="file" accept=".pdf,application/pdf" multiple></div><div class="form-field"><label for="learner-message">Tell us about your learning goal</label><textarea id="learner-message" name="message" rows="5" cols="40" maxlength="500" placeholder="Write a short introduction..."></textarea></div><input type="hidden" name="form_source" value="techskills-academy-demo"></fieldset>
+      <fieldset><legend>Form indicators</legend><label for="form-progress">Example completion indicator</label><progress id="form-progress" value="70" max="100">70%</progress><p><label for="fee-meter">Example fee status</label></p><meter id="fee-meter" min="0" max="100" low="30" high="80" optimum="100" value="20">20%</meter><p class="small-note">These indicators are static HTML examples, not live form tracking.</p></fieldset>
+      <div class="form-actions"><button class="action-button" type="submit">Submit registration</button><button class="action-button alt" type="reset">Reset form</button><input class="action-button alt" type="button" value="Demo button" title="Demonstration button; no action is attached"></div>
+    </form>
+  </main>
+  <!-- Shared footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>TechSkills Academy</strong><p>Practical learning for a changing digital world.</p><small>&copy; 2026 TechSkills Academy. All rights reserved.</small></div>
+      <div><address>Learning Avenue, Technopark Road<br>Thiruvananthapuram, Kerala, India<br><a href="mailto:hello@techskills.example">hello@techskills.example</a></address><a class="back-top" href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+</body>
+</html>
